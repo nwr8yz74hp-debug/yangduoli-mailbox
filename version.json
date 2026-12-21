@@ -1,9 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.2/yangduoli-mailbox.apk",
-  "notes": "双向发文件：消息带附件，回复可加附件。",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.3/yangduoli-mailbox.apk",
+  "notes": "改名「羊聊」；直达发送，不再通过邮箱。",
   "history": [
+    {
+      "versionName": "1.3",
+      "notes": "改名羊聊、直达发送"
+    },
     {
       "versionName": "1.2",
       "notes": "双向发文件"
