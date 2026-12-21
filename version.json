@@ -1,9 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v2.2/yangduoli-mailbox.apk",
-  "notes": "深色玻璃风界面，涂鸦暗纹背景。",
+  "versionCode": 8,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v2.3/yangduoli-mailbox.apk",
+  "notes": "不用钥匙了，直接发。",
   "history": [
+    {
+      "versionName": "2.3",
+      "notes": "免钥匙发送"
+    },
     {
       "versionName": "2.2",
       "notes": "Telegram 风深色界面"
