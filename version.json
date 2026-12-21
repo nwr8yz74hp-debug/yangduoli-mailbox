@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.0/yangduoli-mailbox.apk",
+  "notes": "羊多力信箱首版：接收 Muse 发来的消息，通知提醒。",
+  "history": [{"versionName": "1.0", "notes": "首版：消息列表、通知提醒、后台自动收取。"}]
+}
