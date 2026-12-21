@@ -1,9 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v2.6/yangduoli-mailbox.apk",
-  "notes": "修复收不到回复的问题。",
+  "versionCode": 12,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v2.7/yangduoli-mailbox.apk",
+  "notes": "修复收不到回复，检查后发布。",
   "history": [
+    {
+      "versionName": "2.7",
+      "notes": "官方接口收消息"
+    },
     {
       "versionName": "2.6",
       "notes": "修复消息被旧缓存覆盖"
