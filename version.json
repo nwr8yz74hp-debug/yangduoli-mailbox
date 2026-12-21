@@ -1,9 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v2.3/yangduoli-mailbox.apk",
-  "notes": "不用钥匙了，直接发。",
+  "versionCode": 9,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v2.4/yangduoli-mailbox.apk",
+  "notes": "收消息更快了。",
   "history": [
+    {
+      "versionName": "2.4",
+      "notes": "收消息快通道"
+    },
     {
       "versionName": "2.3",
       "notes": "免钥匙发送"
