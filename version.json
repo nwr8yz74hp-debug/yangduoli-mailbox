@@ -1,9 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.1/yangduoli-mailbox.apk",
-  "notes": "双向信箱：可以回复羊多力；收消息更及时。",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.2/yangduoli-mailbox.apk",
+  "notes": "双向发文件：消息带附件，回复可加附件。",
   "history": [
+    {
+      "versionName": "1.2",
+      "notes": "双向发文件"
+    },
     {
       "versionName": "1.1",
       "notes": "双向回复、收消息镜像优化"
