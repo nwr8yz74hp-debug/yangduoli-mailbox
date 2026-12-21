@@ -1,7 +1,16 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.0/yangduoli-mailbox.apk",
-  "notes": "羊多力信箱首版：接收 Muse 发来的消息，通知提醒。",
-  "history": [{"versionName": "1.0", "notes": "首版：消息列表、通知提醒、后台自动收取。"}]
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-mailbox/releases/download/v1.1/yangduoli-mailbox.apk",
+  "notes": "双向信箱：可以回复羊多力；收消息更及时。",
+  "history": [
+    {
+      "versionName": "1.1",
+      "notes": "双向回复、收消息镜像优化"
+    },
+    {
+      "versionName": "1.0",
+      "notes": "首版：消息列表、通知提醒、后台自动收取。"
+    }
+  ]
 }
